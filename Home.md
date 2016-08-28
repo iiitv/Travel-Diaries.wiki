@@ -9,4 +9,4 @@
 * Know the best time of the year to visit the place
 * Know the Adventure spots nearby 
 
-### If you feel there should be some other features too, go ahead and open an issue. 
+PS: If you feel there should be some other features too, go ahead and open an issue. 
