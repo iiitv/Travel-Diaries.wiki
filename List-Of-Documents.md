@@ -8,7 +8,6 @@
 + Cost Estimation
 + Quality Assurance Plan
 + Configuration Management Plan
-+ Test Plan
 + Risk Management,Mitigation and Monitoring Plan
 + Gantt Chart
 
