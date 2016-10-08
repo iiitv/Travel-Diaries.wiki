@@ -4,7 +4,7 @@
 ## List of Features: 
 
 * Geo-Tagged Photos
-* Follow Your Favorite Blogger
+* Follow Your Favorite Blogger 
 * Share your travel experiences with your people who follow you
 * Know the best time of the year to visit the place
 * Know the Adventure spots nearby 
